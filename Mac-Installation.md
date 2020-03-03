@@ -10,3 +10,6 @@ Pre-1.0 releases do not include a digital signing certificate, so the Mac OS wil
 ![warning-3](https://user-images.githubusercontent.com/4305692/71678361-3811bf00-2d42-11ea-860e-c5ebcea5f245.png)
 3. At the bottom of the screen, click "Open anyway" next to the CorpusTextProcessor.pkg
 ![warning-4](https://user-images.githubusercontent.com/4305692/71678362-3811bf00-2d42-11ea-93e8-d9c6dc6fa05e.png)
+
+## Troubleshooting: System Needs Upgrade
+If the corpus text processing tool crashes after installation, please consider upgrading your Mac operation system from High Sierra. The tool works in Mojave and Catalina. 
